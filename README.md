@@ -15,7 +15,8 @@ An automated customer and visitor response workflow built with **Make**, **Googl
 4. **Automated Delivery (`Gmail - Send an Email`):** Sends the AI-generated confirmation email directly to the submitter's email address.
 
 ## Workflow Architecture
-![Make Workflow Screenshot](<YOUR_SCREENSHOT_NAME.png>)
+![Make Workflow Screenshot](<Screenshot 2026-12-07 064711.png>)
+
 
 ## How to Use This Blueprint
 1. Download the `.json` blueprint file from this repository.
